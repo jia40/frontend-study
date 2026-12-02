@@ -1,0 +1,13 @@
+function solution(arr) {
+    var answer=[]
+    // 가장 작은 값 찾기
+    var result=Math.min(...arr);
+    // 가장 작은 값을 제외한 배열
+    answer=arr.filter(num=>num>result)
+    if(answer.length===0){
+        // 3. 빈 배열 예외 처리
+        return [-1];
+    }
+    return answer;
+    
+}
