@@ -28,4 +28,4 @@ arr.reduce((acc,cur)=>{
 
     return acc+cur;
 
-},0 )
+},0)

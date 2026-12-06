@@ -1,0 +1,45 @@
+// 짝수 구하기
+// const arr = [1, 4, 7, 8, 10, 13];
+
+// let sum=0;
+// for(let i=0;i<arr.length;i++){
+//     if(arr[i]%2===0){
+//         sum=sum+1;
+//     }
+// }
+// console.log(sum);
+
+// 양수의 합계 구하기
+// const arr = [-3, 5, 0, -2, 8, 4, -1];
+
+// let sum=0;
+// for(let i=0;i<arr.length;i++){
+//     if(arr[i]>0){
+//         sum=sum+arr[i];
+//     }
+// }
+// console.log(sum);
+
+
+const arr = [1, 4, 7, 8, 10, 13, 18];
+let count=0;
+let sum=0;
+
+// 1. 짝수의 합계와 개수 누적
+for(let i=0;i<arr.length;i++){
+    if(arr[i]%2===0){
+        sum=sum+arr[i];
+        count=count+1;
+    }
+}
+// 2. 예외 상황 처리
+// 1) 짝수있을 때 
+if(count===0){
+    console.log(count);
+//2) 짝수 없을 때
+}else{
+     // 3. 평균 계산 및 출력
+    const average=sum/count;
+    console.log(average);
+}
+
