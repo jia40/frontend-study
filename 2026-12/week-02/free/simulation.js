@@ -50,9 +50,35 @@
 // }
 // console.log(hp);
 
-for(let i = 0; i < 5; i++){
-    console.log(i);
-    if(i === 2){
-        break;
+// for(let i = 0; i < 5; i++){
+//     console.log(i);
+//     if(i === 2){
+//         break;
+//     }
+
+// 시뮬레이션 복습
+const transactions = [
+    ["deposit", 3000],
+    ["withdraw", 2000],
+    ["withdraw", 7000],
+    ["deposit", 1000],
+    ["withdraw", 4000]
+];
+
+let balance = 5000;
+
+// 문제 해결 과정 설계
+for(let i=0;i<transactions.length;i++){
+    if(transactions[i][0]==="withdraw"){
+        if(balance>=transactions[i][1]){
+            balance=balance-transactions[i][1];
+        }
+        
     }
+    if(transactions[i][0]==="deposit"){
+        balance=balance+transactions[i][1];
+    }
+    
 }
+console.log(balance);
+
