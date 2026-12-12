@@ -7,17 +7,14 @@ function solution(a, b, n) {
 
     // 1. 빈 병이 충분한 동안 반복
     while(n>=a){
-         let cola=n%a; // 18개
         // 2. 교환 가능한 횟수 구하기
-        let count=cola/a;
+        let count=Math.floor(n/a);
         // 3. 교환하지 못하고 남은 빈 병 구하기
-        let nochange=n-count;
+        let nochange=n%a;
         // 4. 새로 받은 콜라 개수 구하기
         let newcola=count*b;
         // 5. 받은 콜라 개수 누적하기
-        for(let i=0;i<count;i++){
-            let sum=newcola++;
-        }
+        result=result+newcola;
         // 6. 현재 가지고 있는 빈 병 개수 갱신하기
         n=nochange+newcola;
     }

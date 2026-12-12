@@ -78,7 +78,7 @@ let min=Infinity;
 for(let i=0;i<prices.length;i++){
     const minus=Math.abs(prices[i][0]-prices[i][1]);
     max=Math.max(max,minus);
-    min=Math.max(min,minus);
+    min=Math.min(min,minus);
 }
 
 console.log("최댓값: ",max);
