@@ -14,7 +14,6 @@ let head = 0;
 for(let i=0;i<commands.length;i++){
 
 
-
 // 2. COMPLETE인 경우
 // 대기 중인 손님이 있다면 head 증가
 if(commands[i]==="COMPLETE"){
