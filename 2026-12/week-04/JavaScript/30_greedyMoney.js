@@ -26,5 +26,5 @@ for(let i=0;i<units.length;i++){
 console.log(result); // [1, 1, 3, 1, 1, 1, 2]
 console.log(count);  // 10
 
-// 시간복잡도:
-// 추가 공간복잡도:
+// 시간복잡도: O(n)
+// 추가 공간복잡도: O(n)
